@@ -1,0 +1,11 @@
+[package]
+name = "blanny-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+blanny-css.workspace = true
+blanny-layout.workspace = true
+fontdue.workspace = true
+tiny-skia.workspace = true

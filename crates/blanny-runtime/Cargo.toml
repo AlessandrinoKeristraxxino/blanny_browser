@@ -1,0 +1,15 @@
+[package]
+name = "blanny-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+blanny-css.workspace = true
+blanny-dom.workspace = true
+blanny-html.workspace = true
+blanny-layout.workspace = true
+blanny-render.workspace = true
+fontdue.workspace = true
+lampscript-lang.workspace = true
+lampscript-vm.workspace = true

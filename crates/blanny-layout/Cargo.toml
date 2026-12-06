@@ -1,0 +1,10 @@
+[package]
+name = "blanny-layout"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+blanny-css.workspace = true
+blanny-dom.workspace = true
+fontdue.workspace = true

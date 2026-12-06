@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/blanny-dom",
+    "crates/blanny-html",
+    "crates/blanny-css",
+    "crates/blanny-layout",
+    "crates/blanny-render",
+    "crates/lampscript-vm",
+    "crates/lampscript-lang",
+    "crates/blanny-runtime",
+    "crates/blanny-browser",
+]
+default-members = ["crates/blanny-browser"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+fontdue = "0.9.5"
+softbuffer = "0.4.8"
+tiny-skia = "0.12.0"
+winit = "0.30.13"
+
+blanny-dom = { path = "crates/blanny-dom" }
+blanny-html = { path = "crates/blanny-html" }
+blanny-css = { path = "crates/blanny-css" }
+blanny-layout = { path = "crates/blanny-layout" }
+blanny-render = { path = "crates/blanny-render" }
+lampscript-vm = { path = "crates/lampscript-vm" }
+lampscript-lang = { path = "crates/lampscript-lang" }
+blanny-runtime = { path = "crates/blanny-runtime" }
